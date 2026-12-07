@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `n8n.js` loads `@n8n/chat` 2.4.3 (was 1.46.5).
+
 ## [0.0.10] - 2026-11-25
 
 ### Added
